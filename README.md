@@ -13,12 +13,12 @@ It allows to retrieve the source of most of the known GNUstep Applications like 
 - AClock
 - AddressManager
 - AudioMixer
-- Bean
 - Cynthiune
 - GNUMail
 - Grr
 - GSPdf
 - HelpViewer
+- Ink
 - InnerSpace
 - Preview
 - SimpleAgenda
@@ -26,3 +26,7 @@ It allows to retrieve the source of most of the known GNUstep Applications like 
 
 > [!NOTE]
 > Do NOT install AudioMixer on a RPI machine. You should use instead `AudioMixer` provided by [agnostep-applications](../../../agnostep-applications).
+
+## Purgatory
+
+- Bean:  bad formed RTF/RTFD: see [issue #1](https://github.com/nu-gap/apps-bean/issues/1). In the meanwhile, replaced by Ink.

@@ -1,7 +1,7 @@
 #!/bin/bash
 
 ####################################################
-### gnustep-recommended-apps module
+### AGNoStep gnustep-recommended
 ### (c) 2026 Patrick Cardona
 ###
 ### Thanks for the GNUstep Developers Community
@@ -10,7 +10,7 @@
 ####################################################
 
 ################################
-### Install Bean
+### install Ink
 ################################
 
 ################################
@@ -35,6 +35,10 @@ if [ "$RENAISSANCE" == "YES" ];then
     check_renaissance
 fi
 
+if [ -n "${DEBS}" ];then
+    install_deps ${DEBS}
+fi
+
 sleep 2;clear
 
 ### Build and Install the GNUstep app
@@ -57,7 +61,7 @@ STR="Building and installing ${APP}"
 subtitulo
 
 pushd . >/dev/null
-cd build/${REPO} || exit 1
+cd build/${REPO}/${SUBCATEGORY}/${APPNAME} || exit 1
 _build || exit 1
 popd >/dev/null
 stop
